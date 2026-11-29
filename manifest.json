@@ -156,6 +156,14 @@
         "imageUrl": "https://raw.githubusercontent.com/JellyUX/Homepage/main/docs/icon.png",
         "versions": [
             {
+                "version": "3.1.0.12",
+                "changelog": "### Features\n\n* **admin:** manage an imported list from its section card ([5925ff8](https://github.com/JellyUX/Homepage/commit/5925ff85a0faafdee08160254e0d95722f2996b1))\n* **configuration:** export and import everything the plugin keeps ([320d815](https://github.com/JellyUX/Homepage/commit/320d81529d64557b8cd9aa82809b03638b81e098))\n* **configuration:** move the dates of the seasonal sections to their row ([a561ca8](https://github.com/JellyUX/Homepage/commit/a561ca8e744e76c87aa2f0f3efc4fc89f125224e))\n* **lists:** import a list file and keep it intact on the server ([706f4df](https://github.com/JellyUX/Homepage/commit/706f4df082dfd897aa04ef776ab0404f8e5d4379))\n* **lists:** match an imported list to the library and report the result ([a66f804](https://github.com/JellyUX/Homepage/commit/a66f80479e7a666acb91e4cdd6efc626b8860b32))\n* **lists:** show an imported list as a section backed by a Jellyfin collection ([bcf7706](https://github.com/JellyUX/Homepage/commit/bcf7706508fff96c0c7e39767923b1344ac8c216))\n* **sections:** show any section between a start date and an end date ([36dae5d](https://github.com/JellyUX/Homepage/commit/36dae5dffdf791e4311a088527babd330c92fb55))",
+                "targetAbi": "12.0.0.0",
+                "sourceUrl": "https://github.com/JellyUX/Homepage/releases/download/v3.1.0/jellyux-homepage_3.1.0.12.zip",
+                "checksum": "24f586fc9934f5b3983b775eaa42cfaa",
+                "timestamp": "2026-11-28T22:24:07Z"
+            },
+            {
                 "version": "3.0.0.12",
                 "changelog": "### ⚠ BREAKING CHANGES\n\n* Jellyfin 10.11 is no longer supported. Servers on 10.11\nstay on JellyUX Homepage 2.20.0, whose archive remains on its GitHub\nrelease page.\n\n### Features\n\n* require Jellyfin 12.0 or newer ([35ca347](https://github.com/JellyUX/Homepage/commit/35ca347a576c1e2e26efffcfb044b2845701140a))",
                 "targetAbi": "12.0.0.0",
